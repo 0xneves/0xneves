@@ -2,7 +2,7 @@
   "0xneves/0xneves": {
     "additions": 609,
     "deletions": 30,
-    "pushedAt": "2026-11-30T14:42:27Z"
+    "pushedAt": "2026-12-07T14:25:41Z"
   },
   "0xneves/Decentralized-Bitcoin-Mining-Pool": {
     "additions": 1870,
@@ -43,6 +43,11 @@
     "additions": 657,
     "deletions": 53,
     "pushedAt": "2023-12-11T23:29:21Z"
+  },
+  "0xneves/ascii-pool": {
+    "additions": 92305,
+    "deletions": 62800,
+    "pushedAt": "2026-12-12T19:40:12Z"
   },
   "0xneves/boilerplate-typescript": {
     "additions": 8905,
@@ -118,6 +123,11 @@
     "additions": 532,
     "deletions": 269,
     "pushedAt": "2022-06-03T04:59:06Z"
+  },
+  "0xneves/sleeping-colosseum": {
+    "additions": 8441,
+    "deletions": 2163,
+    "pushedAt": "2026-12-12T19:09:36Z"
   },
   "0xneves/solana-rust": {
     "additions": 18112,
